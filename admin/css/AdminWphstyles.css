@@ -267,6 +267,10 @@ div.wphupdated {
 	margin-top: 20px;
 }
 
+.separator-tiny {
+	margin-top: 10px;
+}
+
 .separator-two{
 	margin-top: 10px;
 	margin-bottom: 10px;
@@ -284,14 +288,14 @@ div.wphupdated {
 	margin: 0 auto;
 	width: 260px;
 	height: 207px;
-	background-image: url(../img/bg_screen.png);
+	background-image: url(../img/button-page-img/bg_screen.png);
 }
 
 .positionChoiceField-IE8{
 	margin: 0 auto;
 	width: 260px;
 	height: 207px;
-	background-image: url(../img/bg_screen.png);
+	background-image: url(../img/button-page-img/bg_screen.png);
 }
 
 
@@ -322,12 +326,12 @@ clear: both;
 
 
 .positionChoiceField .radio-wph span {
-	background: url(../img/bg_radios.png) bottom left;
+	background: url(../img/button-page-img/bg_radios.png) bottom left;
 }
 
 
 .positionChoiceField-IE8.radio-wph span {
-	background: url(../img/bg_radios.png) bottom left;
+	background: url(../img/button-page-img/bg_radios.png) bottom left;
 }
 
 .positionChoiceField .radio-wph span {
